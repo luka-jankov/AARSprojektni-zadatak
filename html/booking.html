@@ -1,9 +1,11 @@
 <!doctype html>
-<html lang="en">
+<html lang="hr">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Rezervacija termina</title>
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/booking.css" />
   </head>
   <body>
     <header>
@@ -19,6 +21,309 @@
         </ul>
       </nav>
     </header>
+    <main>
+      <nav aria-label="Putanja stranice">
+        <a href="index.html">Početna</a> /
+        <span aria-current="page">Rezervacija termina</span>
+      </nav>
+
+      <h1>Rezervirajte svoj termin</h1>
+      <p>Odaberite uslugu, unesite podatke i potvrdite rezervaciju.</p>
+
+      <ol class="booking-steps">
+        <li><a href="#service-vehicle">Usluga i vozilo</a></li>
+        <li><a href="#booking-datetime">Datum i vrijeme</a></li>
+        <li><a href="#booking-contact">Kontakt podaci</a></li>
+      </ol>
+
+      <div class="booking-layout">
+        <form id="booking-form" method="post">
+          <input type="hidden" name="form-type" value="booking" />
+
+          <fieldset id="service-vehicle">
+            <legend>1. Usluga i vozilo</legend>
+
+            <div class="form-field">
+              <label for="booking-service">Odabrana usluga *</label>
+              <select id="booking-service" name="service" required>
+                <option value="">Odaberite uslugu</option>
+                <option value="vanjsko-pranje">Vanjsko pranje</option>
+                <option value="dubinsko-ciscenje">Dubinsko čišćenje</option>
+                <option value="kompletni-detailing">Kompletni detailing</option>
+                <option value="keramicka-zastita">Keramička zaštita</option>
+              </select>
+            </div>
+
+            <div class="form-row">
+              <div class="form-field">
+                <label for="vehicle-model">Marka i model *</label>
+                <input
+                  type="text"
+                  id="vehicle-model"
+                  name="vehicleModel"
+                  placeholder="Volkswagen Golf VII"
+                  required
+                />
+              </div>
+
+              <div class="form-field">
+                <label for="vehicle-year">Godina proizvodnje *</label>
+                <input
+                  type="number"
+                  id="vehicle-year"
+                  name="vehicleYear"
+                  min="1900"
+                  max="2027"
+                  step="1"
+                  placeholder="2019"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-field">
+                <label for="vehicle-registration"
+                  >Registracijska oznaka *</label
+                >
+                <input
+                  type="text"
+                  id="vehicle-registration"
+                  name="registration"
+                  placeholder="ZG 1234 AB"
+                  required
+                />
+              </div>
+
+              <div class="form-field">
+                <label for="vehicle-type">Vrsta vozila *</label>
+                <select id="vehicle-type" name="vehicleType" required>
+                  <option value="">Odaberite vrstu vozila</option>
+                  <option value="car">Osobno vozilo</option>
+                  <option value="suv">SUV</option>
+                  <option value="van">Kombi</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="vehicle-color">Boja vozila</label>
+              <input
+                type="color"
+                id="vehicle-color"
+                name="vehicleColor"
+                value="#333333"
+              />
+            </div>
+
+            <div class="form-field">
+              <label for="vehicle-condition">
+                Procjena zaprljanosti vozila: od 1 do 5
+              </label>
+              <input
+                type="range"
+                id="vehicle-condition"
+                name="vehicleCondition"
+                min="1"
+                max="5"
+                step="1"
+                value="3"
+                aria-describedby="condition-help"
+              />
+              <p id="condition-help">
+                1 – blago zaprljano, 5 – izrazito zaprljano.
+              </p>
+            </div>
+
+            <div class="form-field">
+              <label for="vehicle-photo">Fotografija vozila (neobavezno)</label>
+              <input
+                type="file"
+                id="vehicle-photo"
+                name="vehiclePhoto"
+                accept="image/jpeg,image/png,image/webp"
+              />
+            </div>
+          </fieldset>
+
+          <fieldset id="booking-datetime">
+            <legend>2. Datum i vrijeme</legend>
+
+            <div class="form-field">
+              <label for="booking-date">Datum dolaska *</label>
+              <input
+                type="date"
+                id="booking-date"
+                name="date"
+                aria-describedby="date-help"
+                required
+              />
+              <p id="date-help">
+                Nakon odabira datuma prikazat će se dostupni termini.
+              </p>
+            </div>
+
+            <fieldset id="booking-times" disabled>
+              <legend>Dostupni početci tretmana *</legend>
+
+              <div>
+                <input
+                  type="radio"
+                  id="time-morning"
+                  name="time"
+                  value="09:00"
+                  required
+                />
+                <label for="time-morning">09:00</label>
+              </div>
+
+              <div>
+                <input
+                  type="radio"
+                  id="time-afternoon"
+                  name="time"
+                  value="13:30"
+                  required
+                />
+                <label for="time-afternoon">13:30</label>
+              </div>
+            </fieldset>
+
+            <p id="booking-availability" role="status">
+              Najprije odaberite uslugu i datum.
+            </p>
+          </fieldset>
+
+          <fieldset id="booking-contact">
+            <legend>3. Kontakt podaci</legend>
+
+            <div class="form-row">
+              <div class="form-field">
+                <label for="booking-first-name">Ime *</label>
+                <input
+                  type="text"
+                  id="booking-first-name"
+                  name="firstName"
+                  autocomplete="given-name"
+                  required
+                />
+              </div>
+
+              <div class="form-field">
+                <label for="booking-last-name">Prezime *</label>
+                <input
+                  type="text"
+                  id="booking-last-name"
+                  name="lastName"
+                  autocomplete="family-name"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-field">
+                <label for="booking-email">E-adresa *</label>
+                <input
+                  type="email"
+                  id="booking-email"
+                  name="email"
+                  autocomplete="email"
+                  required
+                />
+              </div>
+
+              <div class="form-field">
+                <label for="booking-phone">Broj mobitela *</label>
+                <input
+                  type="tel"
+                  id="booking-phone"
+                  name="phone"
+                  autocomplete="tel"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="booking-note">Napomena (neobavezno)</label>
+              <textarea
+                id="booking-note"
+                name="note"
+                rows="4"
+                maxlength="1000"
+                placeholder="Na što želite da obratimo posebnu pozornost?"
+              ></textarea>
+            </div>
+          </fieldset>
+
+          <div class="form-checkbox">
+            <input
+              type="checkbox"
+              id="booking-consent"
+              name="consent"
+              required
+            />
+            <label for="booking-consent">
+              Prihvaćam uvjete rezervacije i obradu podataka za potrebe
+              dogovorenog termina. *
+            </label>
+          </div>
+
+          <p id="booking-message" role="status"></p>
+
+          <button type="submit" class="button" id="booking-submit">
+            Potvrdi rezervaciju
+          </button>
+
+          <p>Plaćanje u studiju nakon obavljene usluge. * Obavezna polja.</p>
+        </form>
+
+        <div class="booking-sidebar">
+          <aside class="booking-summary">
+            <h2>Sažetak rezervacije</h2>
+
+            <dl>
+              <dt>Usluga</dt>
+              <dd id="summary-service">Nije odabrana</dd>
+
+              <dt>Vozilo</dt>
+              <dd id="summary-vehicle">Nije uneseno</dd>
+
+              <dt>Termin</dt>
+              <dd id="summary-datetime">Nije odabran</dd>
+
+              <dt>Trajanje</dt>
+              <dd id="summary-duration">—</dd>
+
+              <dt>Ukupno</dt>
+              <dd id="summary-total">—</dd>
+            </dl>
+
+            <p>Plaćanje u studiju nakon obavljene usluge. PDV uključen.</p>
+          </aside>
+
+          <aside class="booking-help">
+            <h2>Dobro je znati</h2>
+
+            <p>
+              Dođite 10 minuta ranije radi pregleda vozila. Uklonite osobne
+              stvari prije dolaska.
+            </p>
+
+            <p>
+              Termin možete promijeniti ili otkazati najkasnije 24 sata prije
+              dolaska.
+            </p>
+
+            <p>
+              Trebate pomoć?
+              <a href="tel:+38512345678">01 2345 678</a>
+            </p>
+          </aside>
+        </div>
+      </div>
+    </main>
     <footer>
       <div class="footer-columns">
         <div>

@@ -1,0 +1,204 @@
+/* Filtri galerije */
+.gallery-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 2rem;
+}
+
+.gallery-filters button {
+  padding: 0.6rem 1.1rem;
+
+  border: 1px solid var(--color-border);
+  border-radius: 2rem;
+  background-color: #fff;
+  color: var(--color-text);
+
+  font-size: 0.9rem;
+  font-weight: 600;
+
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.gallery-filters button:hover,
+.gallery-filters button:focus-visible {
+  border-color: var(--color-accent);
+  background-color: #eff6ff;
+  color: var(--color-accent);
+}
+
+.gallery-filters button[aria-pressed="true"] {
+  border-color: var(--color-accent);
+  background-color: var(--color-accent);
+  color: #fff;
+}
+
+/* Raspored fotografija */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+/* Kartica rada */
+.gallery-card {
+  display: flex;
+  flex-direction: column;
+
+  min-width: 0;
+  overflow: hidden;
+
+  background-color: #fff;
+  border: 1px solid var(--color-border);
+  border-radius: 0.9rem;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    transform 0.2s ease;
+}
+
+.gallery-card:hover,
+.gallery-card:focus-within {
+  border-color: var(--color-accent);
+  box-shadow: 0 0.75rem 1.5rem rgb(15 23 42 / 7%);
+  transform: translateY(-4px);
+}
+
+.gallery-card > img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+
+  background-color: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.gallery-card h2 {
+  margin: 1.25rem 1.25rem 0.5rem;
+  font-size: 1.15rem;
+}
+
+.gallery-card > p {
+  margin: 0 1.25rem 1.25rem;
+  color: var(--color-muted);
+  font-size: 0.85rem;
+}
+
+/* Gumb za otvaranje fotografija */
+.gallery-open {
+  align-self: flex-start;
+  margin: auto 1.25rem 1.25rem;
+  padding: 0;
+
+  border: 0;
+  background-color: transparent;
+  color: var(--color-accent);
+
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-align: left;
+
+  transition:
+    color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.gallery-open:hover,
+.gallery-open:focus-visible {
+  color: var(--color-accent-dark);
+  transform: translateX(3px);
+}
+
+/* Navigacija između stranica galerije */
+.gallery-pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+
+  margin-block: 2rem 1rem;
+}
+
+.gallery-pagination button {
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  padding: 0.5rem 0.85rem;
+
+  border: 1px solid var(--color-border);
+  border-radius: 0.5rem;
+  background-color: #fff;
+  color: var(--color-text);
+
+  font-size: 0.9rem;
+
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.gallery-pagination button:not(:disabled):hover,
+.gallery-pagination button:not(:disabled):focus-visible {
+  border-color: var(--color-accent);
+  background-color: #eff6ff;
+}
+
+.gallery-pagination button[aria-current="page"] {
+  border-color: var(--color-accent);
+  background-color: var(--color-accent);
+  color: #fff;
+}
+
+.gallery-pagination button[aria-current="page"]:hover,
+.gallery-pagination button[aria-current="page"]:focus-visible {
+  background-color: var(--color-accent-dark);
+}
+
+.gallery-pagination button:disabled {
+  background-color: var(--color-surface);
+  color: var(--color-muted);
+  opacity: 0.6;
+}
+
+/* Broj radova i napomena */
+.gallery-count,
+.gallery-note {
+  color: var(--color-muted);
+  font-size: 0.85rem;
+  text-align: center;
+}
+
+.gallery-count {
+  margin-bottom: 0.5rem;
+}
+
+.gallery-note {
+  margin-bottom: 3rem;
+}
+
+/* Tablet */
+@media (max-width: 60rem) {
+  .gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Mobitel */
+@media (max-width: 40rem) {
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-pagination {
+    gap: 0.4rem;
+  }
+
+  .gallery-pagination button {
+    padding-inline: 0.65rem;
+    font-size: 0.85rem;
+  }
+}

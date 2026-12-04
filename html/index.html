@@ -3,8 +3,9 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="/css/style.css" />
     <title>Home page</title>
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/home.css" />
   </head>
   <body>
     <header>
@@ -23,88 +24,167 @@
     <main>
       <section class="hero">
         <div class="hero-content">
-          <h1>Vratite svom vozilu izgled kakav zaslužuje</h1>
-          <p>
+          <p class="hero-eyebrow">AUTO DETAILING · ZAGREB</p>
+
+          <h1>Vratite svom vozilu izgled kakav zaslužuje.</h1>
+
+          <p class="hero-description">
             Od temeljitog čišćenja do dugotrajne zaštite laka. Profesionalna
-            njega prilagođena vašem automobilu
+            njega prilagođena vašem automobilu.
           </p>
-          <a href="booking.html" class="button">Rezervirajte termin</a>
-          <a href="services.html" class="button">Pogledajte usluge</a>
+
+          <div class="hero-actions">
+            <a href="booking.html" class="button">Rezervirajte termin</a>
+
+            <a href="services.html" class="button button-secondary">
+              Pogledajte usluge
+            </a>
+          </div>
         </div>
+
         <img
-          src="/assets/images/placeholder.png"
-          alt="Placeholder"
+          src="../assets/images/placeholder.png"
+          alt="Fotografija automobila — privremena slika"
           width="500"
           height="300"
         />
       </section>
       <ul class="reviews">
-        <li>3+ godina iskustva</li>
-        <li>500+ uređenih vozila</li>
-        <li>4.9/5 ocjena klijenata</li>
-        <li>Zagreb-Maksimir</li>
+        <li>
+          <strong>3+</strong>
+          <span>godina iskustva</span>
+        </li>
+
+        <li>
+          <strong>500+</strong>
+          <span>uređenih vozila</span>
+        </li>
+
+        <li>
+          <strong>4,9/5</strong>
+          <span>ocjena klijenata</span>
+        </li>
+
+        <li>
+          <strong>Zagreb</strong>
+          <span>Maksimir</span>
+        </li>
       </ul>
-      <section>
-        <h2>Njega vašeg vozila</h2>
-        <a href="services.html">Sve usluge &rarr;</a>
-        <article class="service-card">
-          <h3>Vanjsko pranje</h3>
-          <p>Ručno pranje, naplatci i završno sušenje</p>
-          <p><strong>40 € · 1 sat</strong></p>
-          <a href="service-details.html">Pogledaj detalje &rarr;</a>
-        </article>
-        <article class="service-card">
-          <h3>Dubinsko čišćenje</h3>
-          <p>Temeljita njega sjedala i svih površina interijera</p>
-          <p><strong>90 € · 3 sata</strong></p>
-          <a href="service-details.html">Pogledaj detalje &rarr;</a>
-        </article>
-        <article class="service-card">
-          <h3>Kompletni detail</h3>
-          <p>Cjelovito čišćenje i zaštita svih površina</p>
-          <p><strong>180 € · 4 sata</strong></p>
-          <a href="service-details.html">Pogledaj detalje &rarr;</a>
-        </article>
+      <section class="home-services">
+        <div class="section-heading">
+          <h2>Njega za svaki dio vašeg vozila</h2>
+          <a href="services.html">Sve usluge &rarr;</a>
+        </div>
+
+        <div class="home-services-grid">
+          <article class="service-card">
+            <h3>Vanjsko pranje</h3>
+
+            <p>Ručno pranje, naplatci i završno sušenje.</p>
+
+            <p class="service-price">
+              <strong>40 € · 1 sat</strong>
+            </p>
+
+            <a
+              href="service-details.html?service=vanjsko-pranje"
+              class="button button-secondary"
+            >
+              Pogledaj detalje &rarr;
+            </a>
+          </article>
+
+          <article class="service-card">
+            <h3>Dubinsko čišćenje</h3>
+
+            <p>Temeljita njega sjedala i svih površina interijera.</p>
+
+            <p class="service-price">
+              <strong>90 € · 3 sata</strong>
+            </p>
+
+            <a
+              href="service-details.html?service=dubinsko-ciscenje"
+              class="button button-secondary"
+            >
+              Pogledaj detalje &rarr;
+            </a>
+          </article>
+
+          <article class="service-card">
+            <h3>Kompletni detailing</h3>
+
+            <p>Cjelovito čišćenje i zaštita svih površina.</p>
+
+            <p class="service-price">
+              <strong>180 € · 4 sata</strong>
+            </p>
+
+            <a
+              href="service-details.html?service=kompletni-detailing"
+              class="button button-secondary"
+            >
+              Pogledaj detalje &rarr;
+            </a>
+          </article>
+        </div>
       </section>
-      <section>
+      <section class="home-process">
         <h2>Do čistog automobila u 3 koraka</h2>
-        <ol>
+
+        <ol class="steps-list">
           <li>
             <h3>Odaberite uslugu</h3>
-            Pronađite tretman prema potrebama vašeg vozila.
+            <p>Pronađite tretman prema potrebama vašeg vozila.</p>
           </li>
+
           <li>
             <h3>Rezervirajte termin</h3>
-            Odaberite slobodan datum i unesite podatke.
+            <p>Odaberite slobodan datum i unesite podatke.</p>
           </li>
+
           <li>
-            <h3>Uživajte u svom čistom vozilu</h3>
-            Mi preuzimamo brigu. Vi uživate u rezultatu.
+            <h3>Dovezite vozilo</h3>
+            <p>Mi preuzimamo brigu. Vi uživate u rezultatu.</p>
           </li>
         </ol>
       </section>
-      <section>
+
+      <section class="testimonial">
         <img
-          src="/assets/images/placeholder.png"
-          alt="Placeholder"
+          src="../assets/images/placeholder.png"
+          alt="Privremena fotografija interijera automobila"
           width="500"
           height="300"
         />
-        <div>
+
+        <div class="testimonial-content">
           <h2>Iskustva klijenata</h2>
+
+          <p class="testimonial-rating" aria-label="Ocjena: 5 od 5 zvjezdica">
+            ★★★★★
+          </p>
+
           <blockquote>
             <p>
               Auto izgleda kao nov. Sve je bilo dogovoreno unaprijed, od cijene
-              do vremena preuzimanja
+              do vremena preuzimanja.
             </p>
           </blockquote>
-          <p>Ivan K. · Dubinsko čišćenje</p>
+
+          <p class="testimonial-author">
+            Ivan K. · Dubinsko čišćenje · rujan 2026.
+          </p>
         </div>
       </section>
-      <section>
-        <h2>Spremni za novi sjaj?</h2>
-        <p>Odaberite uslugu i rezervirajte termin</p>
-        <a href="booking.html" class="button">Rezervirajte termin</a>
+
+      <section class="booking-cta">
+        <div>
+          <h2>Spremni za novi sjaj?</h2>
+          <p>Odaberite uslugu i pronađite termin koji vam odgovara.</p>
+        </div>
+
+        <a href="booking.html" class="button"> Rezerviraj termin &rarr; </a>
       </section>
     </main>
     <footer>

@@ -1,9 +1,11 @@
 <!doctype html>
-<html lang="en">
+<html lang="hr">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Kontakt</title>
+    <title>Kontakt | AUTO/DETAIL</title>
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/contact.css" />
   </head>
   <body>
     <header>
@@ -19,6 +21,190 @@
         </ul>
       </nav>
     </header>
+    <main>
+      <nav aria-label="Putanja stranice">
+        <a href="index.html">Početna</a> /
+        <span aria-current="page">Kontakt</span>
+      </nav>
+
+      <h1>Javite nam se</h1>
+      <p>Pitanje o tretmanu, vozilu ili terminu? Naš tim rado će vam pomoći.</p>
+
+      <div class="contact-layout">
+        <section class="contact-form-panel">
+          <h2>Pošaljite upit</h2>
+
+          <form id="contact-form" method="post">
+            <input type="hidden" name="form-type" value="contact" />
+
+            <div class="form-row">
+              <div class="form-field">
+                <label for="contact-name">Ime i prezime *</label>
+                <input
+                  type="text"
+                  id="contact-name"
+                  name="fullName"
+                  autocomplete="name"
+                  placeholder="Marko Horvat"
+                  required
+                />
+              </div>
+
+              <div class="form-field">
+                <label for="contact-email">E-adresa *</label>
+                <input
+                  type="email"
+                  id="contact-email"
+                  name="email"
+                  autocomplete="email"
+                  placeholder="marko.horvat@example.com"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-field">
+                <label for="contact-phone">Broj mobitela</label>
+                <input
+                  type="tel"
+                  id="contact-phone"
+                  name="phone"
+                  autocomplete="tel"
+                  placeholder="091 234 5678"
+                />
+              </div>
+
+              <div class="form-field">
+                <label for="contact-subject">Tema upita *</label>
+                <select id="contact-subject" name="subject" required>
+                  <option value="">Odaberite temu</option>
+                  <option value="service">Pitanje o usluzi</option>
+                  <option value="booking">Pitanje o rezervaciji</option>
+                  <option value="ceramic">Keramička zaštita</option>
+                  <option value="other">Ostalo</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="contact-message">Vaša poruka *</label>
+              <textarea
+                id="contact-message"
+                name="message"
+                rows="6"
+                minlength="10"
+                maxlength="2000"
+                placeholder="Pozdrav, zanima me je li kompletni detailing prikladan za moje vozilo."
+                required
+              ></textarea>
+            </div>
+
+            <div class="form-checkbox">
+              <input
+                type="checkbox"
+                id="contact-consent"
+                name="consent"
+                required
+              />
+              <label for="contact-consent">
+                Prihvaćam obradu osobnih podataka radi odgovora na ovaj upit. *
+              </label>
+            </div>
+
+            <p id="contact-form-message" role="status"></p>
+
+            <button type="submit" class="button">Pošalji upit</button>
+
+            <p>Odgovaramo unutar jednog radnog dana. * Obavezna polja.</p>
+          </form>
+        </section>
+
+        <aside class="contact-info">
+          <h2>AUTO/DETAIL studio</h2>
+
+          <dl>
+            <dt>Adresa</dt>
+            <dd>
+              <address>
+                Zagrebačka cesta 145<br />
+                10000 Zagreb
+              </address>
+            </dd>
+
+            <dt>Telefon</dt>
+            <dd>
+              <a href="tel:+38512345678">01 2345 678</a>
+            </dd>
+
+            <dt>E-adresa</dt>
+            <dd>
+              <a href="mailto:info@autodetail.hr">info@autodetail.hr</a>
+            </dd>
+          </dl>
+
+          <table class="opening-hours">
+            <caption>
+              Radno vrijeme
+            </caption>
+
+            <thead>
+              <tr>
+                <th scope="col">Dan</th>
+                <th scope="col">Vrijeme</th>
+              </tr>
+            </thead>
+
+            <tbody>
+              <tr>
+                <th scope="row">Pon – pet</th>
+                <td>08:00 – 18:00</td>
+              </tr>
+
+              <tr>
+                <th scope="row">Subota</th>
+                <td>08:00 – 14:00</td>
+              </tr>
+
+              <tr>
+                <th scope="row">Nedjelja</th>
+                <td>Zatvoreno</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <p>Prijem vozila uz prethodno dogovoren termin.</p>
+          <a href="booking.html" class="button">Rezerviraj termin</a>
+        </aside>
+      </div>
+
+      <section id="location" class="contact-location">
+        <h2>Kako do nas?</h2>
+
+        <iframe
+          src="https://www.google.com/maps?q=Zagreba%C4%8Dka+cesta+145%2C+Zagreb&amp;output=embed"
+          title="Karta lokacije AUTO/DETAIL studija"
+          width="800"
+          height="400"
+          loading="lazy"
+        ></iframe>
+
+        <div class="location-details">
+          <p>
+            Ulaz s glavne ceste. Besplatan parking za klijente ispred studija.
+            Tramvajska stanica udaljena je 5 minuta hoda.
+          </p>
+
+          <a
+            href="https://www.google.com/maps/search/?api=1&amp;query=Zagrebacka+cesta+145+Zagreb"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Otvori u kartama &nearr;
+          </a>
+        </div>
+      </section>
+    </main>
     <footer>
       <div class="footer-columns">
         <div>

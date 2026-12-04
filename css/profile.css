@@ -1,0 +1,353 @@
+/* Raspored profila */
+.profile-layout {
+  display: grid;
+  grid-template-columns: 15rem minmax(0, 1fr);
+  align-items: start;
+  gap: 2rem;
+}
+
+.profile-content {
+  min-width: 0;
+}
+
+.profile-content > section {
+  margin-bottom: 2.5rem;
+}
+
+#appointments,
+#personal-data,
+#vehicle-data {
+  scroll-margin-top: 2rem;
+}
+
+/* Bočna navigacija */
+.profile-sidebar {
+  position: sticky;
+  top: 1.5rem;
+
+  min-width: 0;
+  padding: 1.5rem;
+
+  border: 1px solid var(--color-border);
+  border-radius: 0.9rem;
+  background-color: var(--color-surface);
+}
+
+.profile-sidebar h2 {
+  font-size: 1.15rem;
+}
+
+.profile-sidebar > p {
+  color: var(--color-muted);
+  font-size: 0.85rem;
+}
+
+.profile-sidebar nav ul {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+
+  margin: 1.5rem 0;
+  padding: 0;
+  list-style: none;
+}
+
+.profile-sidebar nav a,
+.profile-sidebar nav button {
+  display: block;
+  width: 100%;
+  padding: 0.65rem 0.75rem;
+
+  border: 0;
+  border-radius: 0.4rem;
+  background-color: transparent;
+  color: var(--color-text);
+
+  font-size: 0.9rem;
+  text-align: left;
+  text-decoration: none;
+
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.profile-sidebar nav a:hover,
+.profile-sidebar nav a:focus-visible,
+.profile-sidebar nav button:hover,
+.profile-sidebar nav button:focus-visible {
+  background-color: #dbeafe;
+  color: var(--color-accent-dark);
+}
+
+#logout-button {
+  color: #b91c1c;
+}
+
+.profile-sidebar > a {
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+/* Naslovi sadržaja */
+.profile-content .section-heading h2,
+.appointment-history > h2,
+.profile-data-card > h2 {
+  font-size: 1.35rem;
+}
+
+#appointments .section-heading {
+  margin-bottom: 1.5rem;
+}
+
+/* Nadolazeće rezervacije */
+#upcoming-appointments {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.appointment-card {
+  min-width: 0;
+  padding: 1.5rem;
+
+  border: 1px solid var(--color-border);
+  border-radius: 0.9rem;
+  background-color: #fff;
+}
+
+.appointment-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+
+  margin-bottom: 1.5rem;
+}
+
+.appointment-heading h3 {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.appointment-heading .booking-status {
+  margin: 0;
+}
+
+/* Datum lijevo, opis usluge desno */
+.appointment-overview {
+  display: grid;
+  grid-template-columns: 10rem minmax(0, 1fr);
+  align-items: center;
+  gap: 1.5rem;
+
+  margin-bottom: 1.5rem;
+}
+
+.appointment-date {
+  padding: 1rem;
+
+  border: 1px solid var(--color-border);
+  border-radius: 0.75rem;
+  background-color: var(--color-surface);
+  text-align: center;
+}
+
+.appointment-date p {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 0.8rem;
+}
+
+.appointment-date p:nth-child(2) {
+  margin-block: 0.25rem;
+  color: var(--color-accent);
+  font-size: 2.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.appointment-date p:last-child {
+  margin-top: 0.5rem;
+  color: var(--color-text);
+  font-weight: 600;
+}
+
+.appointment-info {
+  min-width: 0;
+}
+
+.appointment-info h4 {
+  font-size: 1.25rem;
+}
+
+.appointment-info p {
+  margin-bottom: 0.5rem;
+  color: var(--color-muted);
+  font-size: 0.9rem;
+}
+
+.appointment-info p:last-child {
+  margin-bottom: 0;
+}
+
+.appointment-info strong {
+  color: var(--color-text);
+}
+
+.appointment-card > p {
+  color: var(--color-muted);
+  font-size: 0.85rem;
+}
+
+.appointment-card > p:last-child {
+  margin: 1rem 0 0;
+  font-size: 0.8rem;
+}
+
+/* Akcije rezervacije */
+.appointment-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.appointment-actions .button {
+  padding: 0.65rem 0.85rem;
+  font-size: 0.85rem;
+}
+
+.reschedule-booking {
+  border-color: var(--color-border);
+  background-color: #fff;
+  color: var(--color-text);
+}
+
+.reschedule-booking:hover,
+.reschedule-booking:focus-visible {
+  background-color: var(--color-surface);
+  color: var(--color-accent);
+}
+
+.cancel-booking {
+  border-color: #fecaca;
+  background-color: #fff;
+  color: #b91c1c;
+}
+
+.cancel-booking:hover,
+.cancel-booking:focus-visible {
+  border-color: #fca5a5;
+  background-color: #fef2f2;
+  color: #991b1b;
+  box-shadow: 0 0.5rem 1rem rgb(185 28 28 / 10%);
+}
+
+/* Povijest termina */
+.appointment-history > h2 {
+  margin-bottom: 1.25rem;
+}
+
+.appointment-history table {
+  min-width: 35rem;
+}
+
+.appointment-history td a {
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* Osobni podaci i vozilo */
+.profile-data-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.profile-data-card {
+  display: flex;
+  flex-direction: column;
+
+  min-width: 0;
+  padding: 1.5rem;
+
+  border: 1px solid var(--color-border);
+  border-radius: 0.9rem;
+  background-color: #fff;
+}
+
+.profile-data-card > h2 {
+  margin-bottom: 1.25rem;
+}
+
+.profile-data-card h3 {
+  font-size: 1.1rem;
+}
+
+.profile-data-card dl {
+  margin: 0 0 1.5rem;
+}
+
+.profile-data-card dt {
+  margin: 0.75rem 0 0.2rem;
+  color: var(--color-muted);
+  font-size: 0.8rem;
+}
+
+.profile-data-card dt:first-child {
+  margin-top: 0;
+}
+
+.profile-data-card dd {
+  margin: 0;
+  font-size: 0.9rem;
+  overflow-wrap: anywhere;
+}
+
+.profile-data-card .button {
+  align-self: flex-start;
+  margin-top: auto;
+  font-size: 0.85rem;
+}
+
+/* Tablet */
+@media (max-width: 56rem) {
+  .profile-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .profile-sidebar {
+    position: static;
+  }
+
+  .profile-sidebar nav ul {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+}
+
+/* Mobitel */
+@media (max-width: 40rem) {
+  .appointment-overview {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+
+  .profile-data-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .appointment-actions {
+    flex-direction: column;
+  }
+
+  .appointment-actions .button {
+    width: 100%;
+  }
+
+  .appointment-card,
+  .profile-sidebar,
+  .profile-data-card {
+    padding: 1.25rem;
+  }
+}

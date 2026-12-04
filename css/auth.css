@@ -1,0 +1,216 @@
+/* Raspored prijave i registracije */
+.register-layout,
+.login-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(17rem, 0.9fr);
+  align-items: start;
+  gap: 3rem;
+}
+
+.register-layout > div,
+.login-panel {
+  min-width: 0;
+}
+
+/* Kartice obrazaca */
+#register-form,
+.login-panel {
+  padding: 2rem;
+
+  border: 1px solid var(--color-border);
+  border-radius: 1rem;
+  background-color: #fff;
+  box-shadow: 0 0.75rem 2rem rgb(15 23 42 / 4%);
+}
+
+.login-panel > h2 {
+  margin-bottom: 1.5rem;
+  font-size: 1.25rem;
+}
+
+#register-form > .button,
+#login-form > .button {
+  width: 100%;
+}
+
+/* Polje lozinke i gumb za prikaz */
+.password-field {
+  display: flex;
+  align-items: stretch;
+  gap: 0.5rem;
+  min-width: 0;
+}
+
+.password-field input {
+  flex: 1;
+}
+
+.password-field button {
+  flex-shrink: 0;
+  padding: 0.5rem 0.75rem;
+
+  border: 1px solid var(--color-border);
+  border-radius: 0.5rem;
+  background-color: var(--color-surface);
+  color: var(--color-accent);
+
+  font-size: 0.8rem;
+  font-weight: 600;
+
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.password-field button:hover,
+.password-field button:focus-visible {
+  border-color: var(--color-accent);
+  background-color: #eff6ff;
+}
+
+/* Zapamti me i zaboravljena lozinka */
+.login-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.login-options .form-checkbox {
+  margin-bottom: 0;
+}
+
+#forgot-password {
+  padding: 0;
+  border: 0;
+  background-color: transparent;
+  color: var(--color-accent);
+
+  font-size: 0.85rem;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+#forgot-password:hover {
+  color: var(--color-accent-dark);
+}
+
+/* Poveznice ispod obrazaca */
+.register-layout > div > p {
+  margin-top: 1rem;
+  color: var(--color-muted);
+  font-size: 0.9rem;
+}
+
+.login-panel > p {
+  margin-top: 1.5rem;
+  color: var(--color-muted);
+  font-size: 0.9rem;
+}
+
+.login-panel > .button {
+  width: 100%;
+}
+
+/* Informativni blokovi desno */
+.register-benefits,
+.login-benefits {
+  padding: 2rem;
+
+  border: 1px solid #dbeafe;
+  border-radius: 1rem;
+  background: linear-gradient(135deg, #eff6ff, #f5f7fa);
+}
+
+.register-benefits h2,
+.login-benefits h2 {
+  margin-bottom: 1rem;
+  font-size: clamp(1.5rem, 2.5vw, 2rem);
+  letter-spacing: -0.03em;
+}
+
+.register-benefits p,
+.login-benefits p {
+  color: var(--color-muted);
+  font-size: 0.95rem;
+}
+
+.register-benefits > p:first-child {
+  color: var(--color-accent);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+/* Prednosti registracije */
+.register-benefits ol {
+  display: grid;
+  gap: 1.5rem;
+
+  margin: 1.5rem 0 2rem;
+  padding: 0;
+  list-style: none;
+  counter-reset: benefit;
+}
+
+.register-benefits li {
+  counter-increment: benefit;
+}
+
+.register-benefits h3 {
+  font-size: 1rem;
+}
+
+.register-benefits h3::before {
+  content: counter(benefit, decimal-leading-zero) " / ";
+  color: var(--color-accent);
+}
+
+.register-benefits li p {
+  margin: 0;
+  font-size: 0.85rem;
+}
+
+.register-benefits > .button,
+.login-benefits > .button {
+  width: 100%;
+  margin-top: 0.5rem;
+}
+
+.login-benefits > .button {
+  margin-bottom: 1.5rem;
+}
+
+/* Tablet i mobitel */
+@media (max-width: 56rem) {
+  .register-layout,
+  .login-layout {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}
+
+@media (max-width: 30rem) {
+  #register-form,
+  .login-panel,
+  .register-benefits,
+  .login-benefits {
+    padding: 1.25rem;
+  }
+
+  .password-field {
+    flex-direction: column;
+  }
+}
+/* Diskretni uzorak u informativnim karticama */
+.register-benefits,
+.login-benefits {
+  background-image:
+    url("../assets/images/detail-pattern.svg"),
+    linear-gradient(135deg, #eff6ff, #f5f7fa);
+
+  background-repeat: repeat, no-repeat;
+  background-size: 15rem 15rem, cover;
+}

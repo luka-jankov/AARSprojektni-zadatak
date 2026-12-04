@@ -1,9 +1,11 @@
 <!doctype html>
-<html lang="en">
+<html lang="hr">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Potvrda rezervacije</title>
+    <title>Potvrda rezervacije | AUTO/DETAIL</title>
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/booking.css" />
   </head>
   <body>
     <header>
@@ -19,6 +21,149 @@
         </ul>
       </nav>
     </header>
+    <main>
+      <nav aria-label="Putanja stranice">
+        <a href="index.html">Početna</a> /
+        <a href="booking.html">Rezervacija</a> /
+        <span aria-current="page">Potvrda</span>
+      </nav>
+
+      <h1>Vaš termin je potvrđen</h1>
+      <p>
+        Hvala, <span id="confirmation-first-name">Marko</span>! Veselimo se
+        vašem dolasku u AUTO/DETAIL studio.
+      </p>
+
+      <section class="confirmation-banner">
+        <h2>
+          Rezervacija
+          <span id="confirmation-id">AD-2026-0142</span>
+        </h2>
+        <p>Podaci o vašoj rezervaciji nalaze se u nastavku.</p>
+        <p class="booking-status">Potvrđeno</p>
+      </section>
+
+      <div class="confirmation-layout">
+        <section class="confirmation-summary">
+          <h2>Vaša rezervacija</h2>
+
+          <dl>
+            <dt>Usluga</dt>
+            <dd id="confirmation-service">Kompletni detailing</dd>
+
+            <dt>Vozilo</dt>
+            <dd>
+              <span id="confirmation-vehicle">Volkswagen Golf VII · 2019.</span>
+              <br />
+              <span id="confirmation-registration">ZG 1234 AB</span>
+            </dd>
+
+            <dt>Termin</dt>
+            <dd id="confirmation-datetime">12. 11. 2026. · 09:00 – 13:00</dd>
+
+            <dt>Trajanje</dt>
+            <dd id="confirmation-duration">4 sata</dd>
+
+            <dt>Ukupno</dt>
+            <dd>
+              <strong id="confirmation-total">180 €</strong>
+            </dd>
+          </dl>
+
+          <p>Plaćanje u studiju nakon obavljene usluge. PDV uključen.</p>
+        </section>
+
+        <section class="confirmation-arrival">
+          <h2>Podaci o dolasku</h2>
+
+          <dl>
+            <dt>Klijent</dt>
+            <dd id="confirmation-client">Marko Horvat</dd>
+
+            <dt>E-adresa</dt>
+            <dd id="confirmation-email">marko.horvat@example.com</dd>
+
+            <dt>Mobitel</dt>
+            <dd id="confirmation-phone">091 234 5678</dd>
+
+            <dt>Lokacija</dt>
+            <dd>
+              <address>
+                AUTO/DETAIL<br />
+                Zagrebačka cesta 145, Zagreb
+              </address>
+            </dd>
+
+            <dt>Napomena</dt>
+            <dd id="confirmation-note">
+              Molim obratiti pozornost na mrlje na stražnjim sjedalima.
+            </dd>
+          </dl>
+
+          <a
+            href="https://www.google.com/maps/search/?api=1&amp;query=Zagrebacka+cesta+145+Zagreb"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Prikaži upute za dolazak &nearr;
+          </a>
+        </section>
+      </div>
+
+      <div class="confirmation-actions">
+        <a href="profile.html" class="button">Moji termini</a>
+
+        <button
+          type="button"
+          id="add-to-calendar"
+          class="button button-secondary"
+        >
+          Dodaj u kalendar
+        </button>
+
+        <button
+          type="button"
+          id="print-confirmation"
+          class="button button-secondary"
+        >
+          Ispiši potvrdu
+        </button>
+      </div>
+
+      <p id="confirmation-message" role="status"></p>
+
+      <section class="confirmation-next">
+        <h2>Što slijedi?</h2>
+
+        <ol>
+          <li>
+            <h3>Pripremite vozilo</h3>
+            <p>Uklonite osobne stvari iz kabine i prtljažnika.</p>
+          </li>
+
+          <li>
+            <h3>Dođite u <span id="confirmation-arrival-time">08:50</span></h3>
+            <p>
+              Kratko ćemo pregledati vozilo prije početka u
+              <span id="confirmation-start-time">09:00</span>.
+            </p>
+          </li>
+
+          <li>
+            <h3>Preuzmite u <span id="confirmation-end-time">13:00</span></h3>
+            <p>Javit ćemo vam čim vozilo bude spremno.</p>
+          </li>
+        </ol>
+      </section>
+
+      <p>
+        Promjena plana? Termin možete promijeniti ili otkazati u
+        <a href="profile.html">profilu</a> do
+        <span id="confirmation-cancellation-deadline">
+          11. 11. 2026. u 09:00 </span
+        >. Za pomoć nazovite <a href="tel:+38512345678">01 2345 678</a>.
+      </p>
+    </main>
     <footer>
       <div class="footer-columns">
         <div>

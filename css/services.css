@@ -1,0 +1,429 @@
+/* Filtri usluga */
+.service-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 2rem;
+}
+
+.service-filters button {
+  padding: 0.6rem 1.1rem;
+
+  border: 1px solid var(--color-border);
+  border-radius: 2rem;
+  background-color: #fff;
+  color: var(--color-text);
+
+  font-size: 0.9rem;
+  font-weight: 600;
+
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.service-filters button:hover,
+.service-filters button:focus-visible {
+  border-color: var(--color-accent);
+  background-color: #eff6ff;
+  color: var(--color-accent);
+}
+
+.service-filters button[aria-pressed="true"] {
+  border-color: var(--color-accent);
+  background-color: var(--color-accent);
+  color: #fff;
+}
+
+/* Raspored kartica */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2rem;
+}
+
+/* Fotografija na vrhu kartice */
+.services-grid .service-card > img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-bottom: 1px solid var(--color-border);
+}
+
+/* Sadržaj ispod fotografije */
+.service-card-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 1.5rem;
+}
+
+.service-card-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.service-card-heading h2 {
+  margin: 0;
+  font-size: 1.3rem;
+}
+
+.service-card-heading > p {
+  margin: 0;
+  color: var(--color-text);
+  font-size: 1.25rem;
+  white-space: nowrap;
+}
+
+.service-card-content > p {
+  font-size: 0.95rem;
+}
+
+/* Popis uključenih postupaka */
+.service-card-content > p:last-of-type {
+  margin-bottom: 1.5rem;
+  padding-top: 1rem;
+
+  border-top: 1px solid var(--color-border);
+  font-size: 0.8rem;
+}
+
+/* Linkovi na dnu kartice */
+.service-card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: auto;
+}
+
+.service-card-actions .button {
+  padding: 0.65rem 1rem;
+  font-size: 0.85rem;
+}
+
+/* Napomena o cijenama */
+.services-price-note {
+  max-width: 90ch;
+  margin-block: 1.5rem 3rem;
+  color: var(--color-muted);
+  font-size: 0.85rem;
+}
+
+/* Mobitel i uži tablet */
+@media (max-width: 48rem) {
+  .services-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+}
+
+@media (max-width: 30rem) {
+  .service-card-actions {
+    flex-direction: column;
+  }
+
+  .service-card-actions .button {
+    width: 100%;
+  }
+
+  .service-card-content {
+    padding: 1.25rem;
+  }
+}
+/* DETALJI USLUGE */
+
+/* Fotografija i kartica za rezervaciju */
+.service-overview {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(17rem, 1fr);
+  align-items: start;
+  gap: 2rem;
+  margin-block: 1.5rem 3.5rem;
+}
+
+.service-overview > img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 1rem;
+}
+
+.service-detail-info {
+  padding: 1.75rem;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 1rem;
+}
+
+.service-detail-info h2 {
+  font-size: 1.25rem;
+}
+
+.service-detail-info > p {
+  color: var(--color-muted);
+  font-size: 0.85rem;
+}
+
+/* Oznaka "Najčešći odabir" */
+.service-detail-info h2 + p {
+  display: inline-block;
+  margin-bottom: 0;
+  padding: 0.3rem 0.65rem;
+
+  border-radius: 2rem;
+  background-color: #dbeafe;
+  color: var(--color-accent-dark);
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.service-detail-info .service-price {
+  margin-block: 1rem;
+  color: var(--color-text);
+  font-size: 2.5rem;
+  line-height: 1.2;
+}
+
+/* Trajanje i uključeni sadržaj */
+.service-detail-info dl {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.75rem 1rem;
+  margin: 0 0 1.5rem;
+}
+
+.service-detail-info dt {
+  color: var(--color-muted);
+  font-size: 0.85rem;
+}
+
+.service-detail-info dd {
+  margin: 0;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-align: right;
+}
+
+.service-detail-info .button {
+  width: 100%;
+  margin-bottom: 1rem;
+}
+
+.service-detail-info > p:last-child {
+  margin-bottom: 0;
+  font-size: 0.8rem;
+}
+
+/* Sadržaj paketa i napomena prije dolaska */
+.service-description {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(17rem, 1fr);
+  align-items: start;
+  gap: 2rem;
+  margin-bottom: 3.5rem;
+}
+
+.service-description h2,
+.service-process h2,
+.faq h2 {
+  margin-bottom: 1.5rem;
+  font-size: 1.5rem;
+}
+
+#service-includes {
+  scroll-margin-top: 2rem;
+}
+
+#service-includes ul {
+  display: grid;
+  gap: 1rem;
+
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+#service-includes li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+#service-includes li::before {
+  content: "✓";
+  flex-shrink: 0;
+  color: var(--color-accent);
+  font-weight: 700;
+}
+
+.arrival-info {
+  padding: 1.5rem;
+  background-color: var(--color-surface);
+  border-left: 3px solid var(--color-accent);
+  border-radius: 0.75rem;
+}
+
+.arrival-info h2 {
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+}
+
+.arrival-info p {
+  color: var(--color-muted);
+  font-size: 0.9rem;
+}
+
+.arrival-info p:last-child {
+  margin-bottom: 0;
+}
+
+/* Koraci tretmana */
+.service-process {
+  margin-bottom: 3.5rem;
+}
+
+.service-process ol {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2rem;
+
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: treatment-step;
+}
+
+.service-process li {
+  counter-increment: treatment-step;
+}
+
+.service-process li::before {
+  content: counter(treatment-step, decimal-leading-zero);
+
+  display: block;
+  margin-bottom: 0.75rem;
+  color: var(--color-accent);
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.service-process h3 {
+  font-size: 1.1rem;
+}
+
+.service-process p {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 0.95rem;
+}
+
+/* Česta pitanja */
+.faq details {
+  padding-block: 1.25rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.faq details:first-of-type {
+  border-top: 1px solid var(--color-border);
+}
+
+.faq summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+
+  list-style: none;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.faq summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq summary::after {
+  content: "+";
+  flex-shrink: 0;
+  color: var(--color-accent);
+  font-size: 1.4rem;
+}
+
+.faq details[open] > summary {
+  margin-bottom: 0.75rem;
+  color: var(--color-accent);
+}
+
+.faq details[open] > summary::after {
+  content: "−";
+}
+
+.faq summary:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 4px;
+}
+
+.faq details p {
+  max-width: 85ch;
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 0.95rem;
+}
+
+/* Kontakt na kraju stranice */
+.service-contact {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.service-contact p {
+  margin: 0;
+  color: var(--color-muted);
+}
+
+.service-contact a {
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* Tablet i mobitel */
+@media (max-width: 56rem) {
+  .service-overview,
+  .service-description {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+}
+
+@media (max-width: 40rem) {
+  .service-overview,
+  .service-description,
+  .service-process {
+    margin-bottom: 2.5rem;
+  }
+
+  .service-process ol {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+
+  .service-contact {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
+  }
+
+  .service-detail-info {
+    padding: 1.25rem;
+  }
+}

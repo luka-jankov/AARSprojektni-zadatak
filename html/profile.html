@@ -1,9 +1,11 @@
 <!doctype html>
-<html lang="en">
+<html lang="hr">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Profil</title>
+    <title>Moj profil i termini | AUTO/DETAIL</title>
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/profile.css" />
   </head>
   <body>
     <header>
@@ -19,6 +21,259 @@
         </ul>
       </nav>
     </header>
+    <main>
+      <nav aria-label="Putanja stranice">
+        <a href="index.html">Početna</a> /
+        <span aria-current="page">Moj profil</span>
+      </nav>
+
+      <h1>Pozdrav, <span id="profile-first-name">Marko</span></h1>
+      <p>Upravljajte svojim podacima, vozilom i rezerviranim terminima.</p>
+
+      <div class="profile-layout">
+        <aside class="profile-sidebar">
+          <h2 id="profile-full-name">Marko Horvat</h2>
+          <p>Član od <span id="profile-member-since">listopada 2026.</span></p>
+
+          <nav aria-label="Navigacija profila">
+            <ul>
+              <li><a href="#appointments">Moji termini</a></li>
+              <li><a href="#personal-data">Osobni podaci</a></li>
+              <li><a href="#vehicle-data">Moja vozila</a></li>
+              <li>
+                <button type="button" id="account-security">
+                  Sigurnost računa
+                </button>
+              </li>
+              <li>
+                <button type="button" id="logout-button">Odjava &rarr;</button>
+              </li>
+            </ul>
+          </nav>
+
+          <p>Trebate pomoć s terminom?</p>
+          <a href="tel:+38512345678">01 2345 678</a>
+        </aside>
+
+        <div class="profile-content">
+          <section id="appointments">
+            <div class="section-heading">
+              <h2>Nadolazeći termin</h2>
+              <a href="booking.html" class="button">Nova rezervacija</a>
+            </div>
+
+            <div id="upcoming-appointments">
+              <article class="appointment-card" data-booking-id="AD-2026-0142">
+                <div class="appointment-heading">
+                  <h3>Rezervacija AD-2026-0142</h3>
+                  <p class="booking-status">Potvrđeno</p>
+                </div>
+
+                <div class="appointment-overview">
+                  <div class="appointment-date">
+                    <p>Studeni 2026.</p>
+                    <p><time datetime="2026-11-12">12.</time></p>
+                    <p>Četvrtak</p>
+                    <p>09:00 – 13:00</p>
+                  </div>
+
+                  <div class="appointment-info">
+                    <h4>Kompletni detailing</h4>
+                    <p>Volkswagen Golf VII · 2019. · ZG 1234 AB</p>
+                    <p>Zagrebačka cesta 145, Zagreb</p>
+                    <p><strong>180 € · 4 sata · Plaćanje u studiju</strong></p>
+                  </div>
+                </div>
+
+                <p>
+                  Napomena: Molim obratiti pozornost na mrlje na stražnjim
+                  sjedalima.
+                </p>
+
+                <div class="appointment-actions">
+                  <a href="booking-confirmation.html" class="button">
+                    Detalji i potvrda
+                  </a>
+
+                  <button
+                    type="button"
+                    class="button reschedule-booking"
+                    data-booking-id="AD-2026-0142"
+                  >
+                    Promijeni termin
+                  </button>
+
+                  <button
+                    type="button"
+                    class="button cancel-booking"
+                    data-booking-id="AD-2026-0142"
+                  >
+                    Otkaži termin
+                  </button>
+                </div>
+
+                <p>
+                  Promjene i otkazivanje dostupni su do
+                  <time datetime="2026-11-11T09:00">11. 11. 2026. u 09:00</time
+                  >.
+                </p>
+              </article>
+            </div>
+
+            <p id="no-upcoming-appointments" hidden>
+              Trenutačno nemate nadolazećih termina.
+              <a href="booking.html">Rezervirajte novi termin</a>.
+            </p>
+
+            <p id="appointments-message" role="status"></p>
+          </section>
+
+          <section class="appointment-history">
+            <h2>Prethodni termini</h2>
+
+            <div
+              class="table-container"
+              tabindex="0"
+              role="region"
+              aria-label="Prethodni termini"
+            >
+              >
+              <table>
+                <caption>
+                  Povijest vaših rezervacija
+                </caption>
+
+                <thead>
+                  <tr>
+                    <th scope="col">Datum</th>
+                    <th scope="col">Usluga</th>
+                    <th scope="col">Iznos</th>
+                    <th scope="col">Status</th>
+                    <th scope="col">Ponovna rezervacija</th>
+                  </tr>
+                </thead>
+
+                <tbody id="appointment-history-body">
+                  <tr>
+                    <td><time datetime="2026-09-18">18. 9. 2026.</time></td>
+                    <td>Vanjsko pranje</td>
+                    <td>40 €</td>
+                    <td>Završeno</td>
+                    <td>
+                      <a href="booking.html?service=vanjsko-pranje"
+                        >Ponovi &rarr;</a
+                      >
+                    </td>
+                  </tr>
+
+                  <tr>
+                    <td><time datetime="2026-08-21">21. 8. 2026.</time></td>
+                    <td>Dubinsko čišćenje</td>
+                    <td>90 €</td>
+                    <td>Završeno</td>
+                    <td>
+                      <a href="booking.html?service=dubinsko-ciscenje"
+                        >Ponovi &rarr;</a
+                      >
+                    </td>
+                  </tr>
+
+                  <tr>
+                    <td><time datetime="2026-07-15">15. 7. 2026.</time></td>
+                    <td>Vanjsko pranje</td>
+                    <td>40 €</td>
+                    <td>Završeno</td>
+                    <td>
+                      <a href="booking.html?service=vanjsko-pranje"
+                        >Ponovi &rarr;</a
+                      >
+                    </td>
+                  </tr>
+
+                  <tr>
+                    <td><time datetime="2026-06-12">12. 6. 2026.</time></td>
+                    <td>Kompletni detailing</td>
+                    <td>180 €</td>
+                    <td>Završeno</td>
+                    <td>
+                      <a href="booking.html?service=kompletni-detailing"
+                        >Ponovi &rarr;</a
+                      >
+                    </td>
+                  </tr>
+
+                  <tr>
+                    <td><time datetime="2026-05-08">8. 5. 2026.</time></td>
+                    <td>Vanjsko pranje</td>
+                    <td>40 €</td>
+                    <td>Završeno</td>
+                    <td>
+                      <a href="booking.html?service=vanjsko-pranje"
+                        >Ponovi &rarr;</a
+                      >
+                    </td>
+                  </tr>
+
+                  <tr>
+                    <td><time datetime="2026-04-17">17. 4. 2026.</time></td>
+                    <td>Keramička zaštita</td>
+                    <td>350 €</td>
+                    <td>Završeno</td>
+                    <td>
+                      <a href="booking.html?service=keramicka-zastita"
+                        >Ponovi &rarr;</a
+                      >
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <div class="profile-data-grid">
+            <section id="personal-data" class="profile-data-card">
+              <h2>Osobni podaci</h2>
+
+              <dl>
+                <dt>Ime i prezime</dt>
+                <dd id="personal-full-name">Marko Horvat</dd>
+
+                <dt>E-adresa</dt>
+                <dd id="personal-email">marko.horvat@example.com</dd>
+
+                <dt>Broj mobitela</dt>
+                <dd id="personal-phone">091 234 5678</dd>
+              </dl>
+
+              <button type="button" id="edit-personal-data" class="button">
+                Uredi podatke
+              </button>
+            </section>
+
+            <section id="vehicle-data" class="profile-data-card">
+              <h2>Moje vozilo</h2>
+
+              <h3 id="profile-vehicle-model">Volkswagen Golf VII</h3>
+
+              <dl>
+                <dt>Godina proizvodnje</dt>
+                <dd id="profile-vehicle-year">2019.</dd>
+
+                <dt>Registracija</dt>
+                <dd id="profile-vehicle-registration">ZG 1234 AB</dd>
+
+                <dt>Vrsta</dt>
+                <dd id="profile-vehicle-type">Osobno vozilo</dd>
+              </dl>
+
+              <button type="button" id="edit-vehicle-data" class="button">
+                Uredi vozilo
+              </button>
+            </section>
+          </div>
+        </div>
+      </div>
+    </main>
     <footer>
       <div class="footer-columns">
         <div>

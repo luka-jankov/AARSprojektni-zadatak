@@ -1,0 +1,287 @@
+/* Uvodna sekcija početne */
+.hero {
+  display: flex;
+  align-items: center;
+  gap: 4rem;
+  padding-block: 5rem;
+}
+
+.hero-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.hero-eyebrow {
+  margin-bottom: 1rem;
+  color: var(--color-accent);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+.hero h1 {
+  margin-bottom: 1.5rem;
+  font-size: clamp(2.25rem, 4vw, 3.75rem);
+  line-height: 1.1;
+  letter-spacing: -0.04em;
+}
+
+.hero-description {
+  max-width: 45ch;
+  margin-bottom: 2rem;
+  color: var(--color-muted);
+  font-size: 1.05rem;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.hero > img {
+  width: 46%;
+  aspect-ratio: 5 / 4;
+  object-fit: cover;
+
+  border: 1px solid var(--color-border);
+  border-radius: 1rem;
+  background-color: var(--color-surface);
+  box-shadow: 0 1rem 2rem rgb(15 23 42 / 8%);
+}
+
+/* Tablet i mobitel */
+@media (max-width: 48rem) {
+  .hero {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 2rem;
+    padding-block: 3rem;
+  }
+
+  .hero > img {
+    width: 100%;
+    aspect-ratio: 5 / 3;
+  }
+}
+
+@media (max-width: 30rem) {
+  .hero-actions {
+    flex-direction: column;
+  }
+
+  .hero-actions .button {
+    width: 100%;
+  }
+}
+/* Statistike */
+.reviews {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.25rem;
+
+  margin: 0;
+  padding: 1.5rem;
+  list-style: none;
+  text-align: center;
+
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 0.75rem;
+}
+
+.reviews li {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.reviews strong {
+  font-size: 1.3rem;
+}
+
+.reviews span {
+  color: var(--color-muted);
+  font-size: 0.85rem;
+}
+
+/* Usluge na početnoj */
+.home-services {
+  padding-block: 4.5rem;
+}
+
+.home-services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.home-services .service-card {
+  padding: 1.75rem;
+}
+
+.home-services .service-card h3 {
+  font-size: 1.25rem;
+}
+
+.home-services .service-price {
+  margin-block: 0.5rem 1.5rem;
+}
+
+.home-services .service-card .button {
+  align-self: flex-start;
+  margin-top: auto;
+  font-size: 0.9rem;
+}
+
+/* Tablet */
+@media (max-width: 60rem) {
+  .home-services-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Mobitel */
+@media (max-width: 40rem) {
+  .reviews {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem;
+  }
+
+  .home-services {
+    padding-block: 3rem;
+  }
+
+  .home-services-grid {
+    grid-template-columns: 1fr;
+  }
+}
+/* Tri koraka */
+.home-process {
+  padding-bottom: 4.5rem;
+}
+
+.home-process > h2 {
+  margin-bottom: 2rem;
+  font-size: clamp(1.5rem, 2.5vw, 2rem);
+}
+
+.steps-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2rem;
+
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: step;
+}
+
+.steps-list li {
+  counter-increment: step;
+}
+
+.steps-list li::before {
+  content: counter(step, decimal-leading-zero);
+
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+
+  width: 3rem;
+  height: 3rem;
+  margin-bottom: 1.25rem;
+
+  border-radius: 0.75rem;
+  background-color: #eff6ff;
+  color: var(--color-accent);
+  font-weight: 700;
+}
+
+.steps-list h3 {
+  font-size: 1.15rem;
+}
+
+.steps-list p {
+  margin: 0;
+  color: var(--color-muted);
+}
+
+/* Iskustvo klijenta */
+.testimonial {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  align-items: center;
+  gap: 3rem;
+
+  margin-bottom: 4.5rem;
+  padding: 2rem;
+
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 1rem;
+}
+
+.testimonial > img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+
+  border: 1px solid var(--color-border);
+  border-radius: 0.75rem;
+}
+
+.testimonial-content {
+  min-width: 0;
+}
+
+.testimonial h2 {
+  font-size: 1.4rem;
+}
+
+.testimonial-rating {
+  margin-bottom: 1rem;
+  color: var(--color-accent);
+  letter-spacing: 0.15em;
+}
+
+.testimonial blockquote {
+  margin: 0 0 1rem;
+}
+
+.testimonial blockquote p {
+  margin: 0;
+  font-size: clamp(1.1rem, 1.5vw, 1.35rem);
+  line-height: 1.7;
+}
+
+.testimonial-author {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 0.9rem;
+}
+
+/* Prilagodba užim ekranima */
+@media (max-width: 48rem) {
+  .home-process {
+    padding-bottom: 3rem;
+  }
+
+  .steps-list {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .testimonial {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    margin-bottom: 3rem;
+    padding: 1.5rem;
+  }
+}
+/* Obrub iz slike oko citata klijenta */
+.testimonial blockquote {
+  padding: 1rem;
+  border: 6px solid transparent;
+  border-image: url("../assets/images/border.svg") 8 stretch;
+}

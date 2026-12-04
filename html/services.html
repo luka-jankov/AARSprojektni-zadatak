@@ -3,7 +3,9 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Usluge</title>
+    <title>Usluge i cijene | AUTO/DETAIL</title>
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/services.css" />
   </head>
   <body>
     <header>
@@ -20,47 +22,219 @@
       </nav>
     </header>
     <main>
+      <nav aria-label="Putanja stranice">
+        <a href="index.html">Početna</a> /
+        <span aria-current="page">Usluge</span>
+      </nav>
+
       <h1>Usluge i cijene</h1>
-      <article class="service-card" id="vanjsko-pranje">
-        <h2>Vanjsko pranje</h2>
-        <p>
-          Sigurno ručno pranje karoserije, čišćenje naplataka i sušenje bez
-          tragova
-        </p>
-        <p><strong>40 € · 1 sat</strong></p>
-        <a href="service-details.html#vanjsko-pranje"> Detalji usluge</a>
-        <a href="booking.html"> Rezerviraj</a>
-      </article>
-      <article class="service-card" id="dubinsko-ciscenje">
-        <h2>Dubinsko čišćenje</h2>
-        <p>Temeljito čišćenje sjedala, tepiha i unutrašnjih površina</p>
-        <p><strong>40 € · 1 sat</strong></p>
-        <a href="service-details.html#dubinsko-ciscenje"> Detalji usluge</a>
-        <a href="booking.html"> Rezerviraj</a>
-      </article>
-      <article class="service-card" id="kompletni-detailing">
-        <h2>Kompletni detailing</h2>
-        <p>
-          Cjelovita njega iznutra i izvana za uredan, svjež i zaštićen automobil
-        </p>
-        <p><strong>40 € · 1 sat</strong></p>
-        <a href="service-details.html#kompletni-detailing"> Detalji usluge</a>
-        <a href="booking.html"> Rezerviraj</a>
-      </article>
-      <article class="service-card" id="keramicka-zastita">
-        <h2>Keramička zaštita</h2>
-        <p>
-          Priprema laka i keramički premaz za dugotrajnu zaštitu i lakše
-          održavanje
-        </p>
-        <p><strong>40 € · 1 sat</strong></p>
-        <a href="service-details.html#keramicka-zastita"> Detalji usluge</a>
-        <a href="booking.html"> Rezerviraj</a>
-      </article>
-      <section>
-        <h2>Spremni za novi sjaj?</h2>
-        <p>Odaberite uslugu i rezervirajte termin</p>
-        <a href="booking.html" class="button">Rezervirajte termin</a>
+      <p>
+        Od redovitog pranja do potpune njege. Odaberite tretman za svoje vozilo.
+      </p>
+
+      <div
+        id="service-filters"
+        class="service-filters"
+        role="group"
+        aria-label="Filtriranje usluga"
+      >
+        <button type="button" data-filter="all" aria-pressed="true">
+          Sve usluge
+        </button>
+
+        <button type="button" data-filter="exterior" aria-pressed="false">
+          Eksterijer
+        </button>
+
+        <button type="button" data-filter="interior" aria-pressed="false">
+          Interijer
+        </button>
+
+        <button type="button" data-filter="protection" aria-pressed="false">
+          Zaštita vozila
+        </button>
+      </div>
+
+      <p id="services-message" role="status"></p>
+
+      <div id="services-list" class="services-grid">
+        <article
+          class="service-card"
+          data-service-id="vanjsko-pranje"
+          data-category="exterior"
+        >
+          <img
+            src="../assets/images/placeholder.png"
+            alt="Vanjsko pranje automobila"
+            width="500"
+            height="300"
+          />
+
+          <div class="service-card-content">
+            <div class="service-card-heading">
+              <h2>Vanjsko pranje</h2>
+              <p><strong>40 €</strong></p>
+            </div>
+
+            <p>
+              Sigurno ručno pranje karoserije, čišćenje naplataka i sušenje bez
+              tragova.
+            </p>
+
+            <p>Trajanje: 1 sat</p>
+            <p>Pretpranje · Ručno pranje · Naplatci · Sušenje</p>
+
+            <div class="service-card-actions">
+              <a
+                href="service-details.html?service=vanjsko-pranje"
+                class="button button-secondary"
+              >
+                Detalji usluge
+              </a>
+
+              <a href="booking.html?service=vanjsko-pranje" class="button">
+                Rezerviraj
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article
+          class="service-card"
+          data-service-id="dubinsko-ciscenje"
+          data-category="interior"
+        >
+          <img
+            src="../assets/images/placeholder.png"
+            alt="Dubinsko čišćenje interijera automobila"
+            width="500"
+            height="300"
+          />
+
+          <div class="service-card-content">
+            <div class="service-card-heading">
+              <h2>Dubinsko čišćenje</h2>
+              <p><strong>90 €</strong></p>
+            </div>
+
+            <p>
+              Temeljito čišćenje sjedala, tepiha i svih unutarnjih površina.
+            </p>
+
+            <p>Trajanje: 3 sata</p>
+            <p>Usisavanje · Ekstrakcija · Plastike · Stakla</p>
+
+            <div class="service-card-actions">
+              <a
+                href="service-details.html?service=dubinsko-ciscenje"
+                class="button button-secondary"
+              >
+                Detalji usluge
+              </a>
+
+              <a href="booking.html?service=dubinsko-ciscenje" class="button">
+                Rezerviraj
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article
+          class="service-card"
+          data-service-id="kompletni-detailing"
+          data-category="exterior interior protection"
+        >
+          <img
+            src="../assets/images/placeholder.png"
+            alt="Automobil nakon kompletnog detailinga"
+            width="500"
+            height="300"
+          />
+
+          <div class="service-card-content">
+            <div class="service-card-heading">
+              <h2>Kompletni detailing</h2>
+              <p><strong>180 €</strong></p>
+            </div>
+
+            <p>
+              Cjelovita njega iznutra i izvana za uredan, svjež i zaštićen
+              automobil.
+            </p>
+
+            <p>Trajanje: 4 sata</p>
+            <p>Vanjsko pranje · Dubinsko čišćenje · Vosak</p>
+
+            <div class="service-card-actions">
+              <a
+                href="service-details.html?service=kompletni-detailing"
+                class="button button-secondary"
+              >
+                Detalji usluge
+              </a>
+
+              <a href="booking.html?service=kompletni-detailing" class="button">
+                Rezerviraj
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article
+          class="service-card"
+          data-service-id="keramicka-zastita"
+          data-category="exterior protection"
+        >
+          <img
+            src="../assets/images/placeholder.png"
+            alt="Nanošenje keramičke zaštite na lak automobila"
+            width="500"
+            height="300"
+          />
+
+          <div class="service-card-content">
+            <div class="service-card-heading">
+              <h2>Keramička zaštita</h2>
+              <p><strong>350 €</strong></p>
+            </div>
+
+            <p>
+              Priprema laka i keramički premaz za dugotrajnu zaštitu i lakše
+              održavanje.
+            </p>
+
+            <p>Trajanje: 8 sati</p>
+            <p>Dekontaminacija · Priprema laka · Keramički premaz</p>
+
+            <div class="service-card-actions">
+              <a
+                href="service-details.html?service=keramicka-zastita"
+                class="button button-secondary"
+              >
+                Detalji usluge
+              </a>
+
+              <a href="booking.html?service=keramicka-zastita" class="button">
+                Rezerviraj
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="services-price-note">
+        Prikazane cijene odnose se na osobna vozila standardne veličine i
+        uključuju PDV. Za SUV, kombi ili izrazito zaprljano vozilo cijenu
+        potvrđujemo prije početka rada.
+      </p>
+
+      <section class="booking-cta">
+        <div>
+          <h2>Spremni za novi sjaj?</h2>
+          <p>Odaberite uslugu i pronađite termin koji vam odgovara.</p>
+        </div>
+
+        <a href="booking.html" class="button"> Rezerviraj termin &rarr; </a>
       </section>
     </main>
     <footer>
