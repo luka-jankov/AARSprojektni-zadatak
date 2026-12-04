@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="en">
+<html lang="hr">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Registracija</title>
+    <title>Registracija | AUTO/DETAIL</title>
   </head>
   <body>
     <header>
@@ -19,6 +19,175 @@
         </ul>
       </nav>
     </header>
+    <main>
+      <nav aria-label="Putanja stranice">
+        <a href="index.html">Početna</a> /
+        <span aria-current="page">Registracija</span>
+      </nav>
+
+      <h1>Izradite svoj račun</h1>
+      <p>Sve rezervacije i podaci o vašem vozilu na jednom mjestu.</p>
+
+      <div class="register-layout">
+        <div>
+          <form id="register-form" method="post">
+            <input type="hidden" name="form-type" value="registration" />
+            <fieldset>
+              <legend>Osobni podaci</legend>
+
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="first-name">Ime *</label>
+                  <input
+                    type="text"
+                    id="first-name"
+                    name="firstName"
+                    autocomplete="given-name"
+                    placeholder="Marko"
+                    required
+                  />
+                </div>
+
+                <div class="form-field">
+                  <label for="last-name">Prezime *</label>
+                  <input
+                    type="text"
+                    id="last-name"
+                    name="lastName"
+                    autocomplete="family-name"
+                    placeholder="Horvat"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label for="register-email">E-adresa *</label>
+                <input
+                  type="email"
+                  id="register-email"
+                  name="email"
+                  autocomplete="email"
+                  placeholder="marko.horvat@gmail.com"
+                  required
+                />
+              </div>
+
+              <div class="form-field">
+                <label for="register-phone">Broj mobitela *</label>
+                <input
+                  type="tel"
+                  id="register-phone"
+                  name="phone"
+                  autocomplete="tel"
+                  placeholder="091 234 5678"
+                  aria-describedby="phone-help"
+                  required
+                />
+                <p id="phone-help">
+                  Koristimo ga samo za obavijesti o vašem terminu.
+                </p>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend>Podaci za prijavu</legend>
+
+              <div class="form-field">
+                <label for="register-password">Lozinka *</label>
+
+                <div class="password-field">
+                  <input
+                    type="password"
+                    id="register-password"
+                    name="password"
+                    autocomplete="new-password"
+                    minlength="8"
+                    pattern="(?=.*[A-Za-z])(?=.*[0-9]).{8,}"
+                    title="Unesite najmanje 8 znakova, uključujući jedno slovo i jedan broj."
+                    aria-describedby="password-help"
+                    required
+                  />
+
+                  <button
+                    type="button"
+                    id="toggle-register-password"
+                    aria-controls="register-password"
+                    aria-pressed="false"
+                  >
+                    Prikaži lozinku
+                  </button>
+                </div>
+
+                <p id="password-help">
+                  Najmanje 8 znakova, jedno slovo i jedan broj.
+                </p>
+              </div>
+
+              <div class="form-field">
+                <label for="confirm-password">Potvrdite lozinku *</label>
+                <input
+                  type="password"
+                  id="confirm-password"
+                  name="confirmPassword"
+                  autocomplete="new-password"
+                  minlength="8"
+                  required
+                />
+              </div>
+            </fieldset>
+
+            <div class="form-checkbox">
+              <input
+                type="checkbox"
+                id="accept-terms"
+                name="acceptTerms"
+                required
+              />
+              <label for="accept-terms">
+                Prihvaćam Uvjete korištenja i Politiku privatnosti. *
+              </label>
+            </div>
+
+            <p id="register-message" role="status"></p>
+
+            <button type="submit" class="button">Izradi račun</button>
+          </form>
+
+          <p>
+            Već imate račun?
+            <a href="login.html">Prijavite se &rarr;</a>
+          </p>
+
+          <p>* Obavezna polja. Podatke možete urediti u svom profilu.</p>
+        </div>
+
+        <aside class="register-benefits">
+          <p>VAŠ AUTO. VAŠ RAČUN.</p>
+          <h2>Manje unosa, lakše rezervacije.</h2>
+
+          <ol>
+            <li>
+              <h3>Rezervirajte bez poziva</h3>
+              <p>Odaberite uslugu i slobodan termin online.</p>
+            </li>
+
+            <li>
+              <h3>Pratite svoje termine</h3>
+              <p>Pregledajte nadolazeće i prethodne posjete.</p>
+            </li>
+
+            <li>
+              <h3>Spremite podatke o vozilu</h3>
+              <p>Pri sljedećoj rezervaciji sve je već spremno.</p>
+            </li>
+          </ol>
+
+          <p>Želite samo dogovoriti termin? Rezervirati možete i kao gost.</p>
+          <a href="booking.html" class="button">Nastavi kao gost &rarr;</a>
+        </aside>
+      </div>
+    </main>
     <footer>
       <div class="footer-columns">
         <div>

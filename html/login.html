@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="en">
+<html lang="hr">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Prijava</title>
+    <title>Prijava | AUTO/DETAIL</title>
   </head>
   <body>
     <header>
@@ -19,6 +19,94 @@
         </ul>
       </nav>
     </header>
+    <main>
+      <nav aria-label="Putanja stranice">
+        <a href="index.html">Početna</a> /
+        <span aria-current="page">Prijava</span>
+      </nav>
+
+      <h1>Dobro došli natrag</h1>
+      <p>Prijavite se za pregled termina i bržu rezervaciju.</p>
+
+      <div class="login-layout">
+        <section class="login-panel">
+          <h2>Prijava u račun</h2>
+
+          <form id="login-form" method="post">
+            <input type="hidden" name="form-type" value="login" />
+
+            <div class="form-field">
+              <label for="login-email">E-adresa</label>
+              <input
+                type="email"
+                id="login-email"
+                name="email"
+                autocomplete="username"
+                placeholder="marko.horvat@gmail.com"
+                required
+              />
+            </div>
+
+            <div class="form-field">
+              <label for="login-password">Lozinka</label>
+
+              <div class="password-field">
+                <input
+                  type="password"
+                  id="login-password"
+                  name="password"
+                  autocomplete="current-password"
+                  required
+                />
+
+                <button
+                  type="button"
+                  id="toggle-login-password"
+                  aria-controls="login-password"
+                  aria-pressed="false"
+                >
+                  Prikaži lozinku
+                </button>
+              </div>
+            </div>
+
+            <div class="login-options">
+              <div class="form-checkbox">
+                <input type="checkbox" id="remember-me" name="rememberMe" />
+                <label for="remember-me">Zapamti me</label>
+              </div>
+
+              <button type="button" id="forgot-password">
+                Zaboravljena lozinka?
+              </button>
+            </div>
+
+            <p id="login-message" role="status"></p>
+
+            <button type="submit" class="button">Prijavi se</button>
+          </form>
+
+          <p>Nemaš račun?</p>
+          <a href="register.html" class="button">Izradi račun</a>
+        </section>
+
+        <aside class="login-benefits">
+          <h2>Vaš sljedeći termin je nekoliko koraka daleko.</h2>
+
+          <p>
+            Upravljajte svojim rezervacijama i spremite podatke o vozilu za
+            lakše zakazivanje sljedećeg tretmana.
+          </p>
+
+          <p>Odaberite uslugu &rarr; Vozilo i termin &rarr; Potvrda</p>
+
+          <a href="booking.html" class="button">Rezerviraj kao gost</a>
+
+          <p>Telefonski dogovor termina:</p>
+          <a href="tel:+38512345678">01 2345 678</a>
+        </aside>
+      </div>
+    </main>
     <footer>
       <div class="footer-columns">
         <div>

@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="en">
+<html lang="hr">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Usluge - Detalji</title>
+    <title>Galerija | AUTO/DETAIL</title>
   </head>
   <body>
     <header>
@@ -20,24 +20,125 @@
       </nav>
     </header>
     <main>
-      <h2>Kompletni detailing</h2>
-      <p>
-        Cjelovita njega iznutra i izvana za uredan, svjež i zaštićen automobil
-      </p>
-      <img
-        src="/assets/images/placeholder.png"
-        alt="Placeholder"
-        width="500"
-        height="300"
-      />
-      <article class="service-detail-info">
-        <h3>Sveobuhvatna njega</h3>
-        <h2>180 €</h2>
-        <p>Trajanja: <b>4 sata</b></p>
-        <p>Uključeno <b>Interijer + eksterijer</b></p>
-        <a href="booking.html" class="button">Rezerviraj ovu uslugu</a>
-        <p>Placanje u radioni. Otkazivanje do <b>24 h</b></p>
-      </article>
+      <nav aria-label="Putanja stranice">
+        <a href="index.html">Početna</a> / <a href="services.html">Usluge</a> /
+        <span aria-current="page">Kompletni detailing</span>
+      </nav>
+
+      <h1>Kompletni detailing</h1>
+      <p>Temeljita njega interijera i eksterijera u jednom paketu.</p>
+
+      <a href="#service-includes">Pogledajte što uključuje paket</a>
+
+      <div class="service-overview">
+        <img
+          src="../assets/images/placeholder.png"
+          alt="Automobil nakon kompletnog detailinga"
+          width="500"
+          height="300"
+        />
+
+        <section class="service-detail-info">
+          <h2>Sveobuhvatna njega</h2>
+          <p>Najčešći odabir</p>
+          <p class="service-price"><strong>180 €</strong></p>
+
+          <dl>
+            <dt>Trajanje</dt>
+            <dd>4 sata</dd>
+
+            <dt>Uključeno</dt>
+            <dd>Interijer + eksterijer</dd>
+          </dl>
+
+          <p>Za osobna vozila standardne veličine. PDV uključen.</p>
+
+          <a href="booking.html" class="button">Rezerviraj ovu uslugu</a>
+
+          <p>Plaćanje u studiju. Otkazivanje do 24 h prije termina.</p>
+        </section>
+      </div>
+
+      <div class="service-description">
+        <section id="service-includes">
+          <h2>Što uključuje paket?</h2>
+
+          <ul>
+            <li>Ručno pranje karoserije i čišćenje naplataka</li>
+            <li>Dekontaminacija površine i zaštitni vosak</li>
+            <li>Usisavanje i dubinsko čišćenje sjedala i tepiha</li>
+            <li>Čišćenje i njega plastike, stakala i detalja</li>
+          </ul>
+        </section>
+
+        <aside class="arrival-info">
+          <h2>Prije dolaska</h2>
+
+          <p>
+            Uklonite osobne stvari iz vozila. Dovedite vozilo 10 minuta prije
+            termina radi kratkog pregleda.
+          </p>
+
+          <p>
+            Za SUV i izrazito zaprljana vozila moguća je doplata, isključivo uz
+            vaš prethodni pristanak.
+          </p>
+        </aside>
+      </div>
+
+      <section class="service-process">
+        <h2>Kako izgleda tretman?</h2>
+
+        <ol>
+          <li>
+            <h3>Prijem vozila</h3>
+            <p>Zajedno provjeravamo stanje i potvrđujemo opseg usluge.</p>
+          </li>
+
+          <li>
+            <h3>Njega i zaštita</h3>
+            <p>Temeljito čistimo vozilo, izvana i iznutra.</p>
+          </li>
+
+          <li>
+            <h3>Završni pregled</h3>
+            <p>Pregledavamo rezultat i dajemo savjete za održavanje.</p>
+          </li>
+        </ol>
+      </section>
+
+      <section class="faq">
+        <h2>Česta pitanja</h2>
+
+        <details open>
+          <summary>Je li uključeno poliranje laka?</summary>
+          <p>
+            Ne. Paket uključuje pranje, dekontaminaciju i vosak. Korekciju laka
+            dogovaramo zasebno nakon pregleda vozila.
+          </p>
+        </details>
+
+        <details>
+          <summary>Kada mogu preuzeti vozilo?</summary>
+          <p>
+            Tretman traje približno četiri sata. Točno vrijeme preuzimanja
+            dogovaramo pri dolasku.
+          </p>
+        </details>
+
+        <details>
+          <summary>Mogu li promijeniti rezervirani termin?</summary>
+          <p>
+            Za promjenu termina javite nam se najmanje 24 sata prije
+            rezerviranog termina.
+          </p>
+        </details>
+      </section>
+
+      <div class="service-contact">
+        <p>Niste sigurni je li ovo pravi paket za vas?</p>
+        <a href="contact.html">Pitajte naš tim &rarr;</a>
+      </div>
     </main>
     <footer>
       <div class="footer-columns">

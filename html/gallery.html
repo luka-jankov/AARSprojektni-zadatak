@@ -19,6 +19,132 @@
         </ul>
       </nav>
     </header>
+    <main>
+      <nav aria-label="Putanja stranice">
+        <a href="index.html">Početna</a> /
+        <span aria-current="page">Galerija</span>
+      </nav>
+
+      <h1>Rezultati našeg rada</h1>
+      <p>Pogledajte odabrana vozila i promjene prije i nakon tretmana.</p>
+
+      <div class="gallery-filters" role="group" aria-label="Filtriranje radova">
+        <button type="button" data-filter="all" aria-pressed="true">
+          Svi radovi
+        </button>
+        <button type="button" data-filter="exterior" aria-pressed="false">
+          Eksterijer
+        </button>
+        <button type="button" data-filter="interior" aria-pressed="false">
+          Interijer
+        </button>
+        <button type="button" data-filter="ceramic" aria-pressed="false">
+          Keramička zaštita
+        </button>
+      </div>
+
+      <div class="gallery-grid">
+        <article class="gallery-card" data-category="interior exterior">
+          <img
+            src="../assets/images/placeholder.png"
+            alt="Interijer Volkswagena Golf VII nakon detailinga"
+            width="500"
+            height="300"
+          />
+          <h2>Volkswagen Golf VII</h2>
+          <p>Kompletni detailing · listopad 2026.</p>
+          <button type="button" class="gallery-open" data-gallery-id="golf">
+            Pogledaj fotografije &rarr;
+          </button>
+        </article>
+
+        <article class="gallery-card" data-category="ceramic exterior">
+          <img
+            src="../assets/images/placeholder.png"
+            alt="Detalj laka BMW-a serije 3 nakon keramičke zaštite"
+            width="500"
+            height="300"
+          />
+          <h2>BMW serije 3</h2>
+          <p>Keramička zaštita · listopad 2026.</p>
+          <button type="button" class="gallery-open" data-gallery-id="bmw">
+            Pogledaj fotografije &rarr;
+          </button>
+        </article>
+
+        <article class="gallery-card" data-category="interior">
+          <img
+            src="../assets/images/placeholder.png"
+            alt="Sjedala Škode Octavije nakon dubinskog čišćenja"
+            width="500"
+            height="300"
+          />
+          <h2>Škoda Octavia</h2>
+          <p>Dubinsko čišćenje · rujan 2026.</p>
+          <button type="button" class="gallery-open" data-gallery-id="octavia">
+            Pogledaj fotografije &rarr;
+          </button>
+        </article>
+
+        <article class="gallery-card" data-category="interior exterior">
+          <img
+            src="../assets/images/placeholder.png"
+            alt="Eksterijer Audija A4 nakon kompletnog detailinga"
+            width="500"
+            height="300"
+          />
+          <h2>Audi A4</h2>
+          <p>Kompletni detailing · rujan 2026.</p>
+          <button type="button" class="gallery-open" data-gallery-id="audi">
+            Pogledaj fotografije &rarr;
+          </button>
+        </article>
+
+        <article class="gallery-card" data-category="exterior">
+          <img
+            src="../assets/images/placeholder.png"
+            alt="Naplatci Renaulta Clio nakon vanjskog pranja"
+            width="500"
+            height="300"
+          />
+          <h2>Renault Clio</h2>
+          <p>Vanjsko pranje · rujan 2026.</p>
+          <button type="button" class="gallery-open" data-gallery-id="clio">
+            Pogledaj fotografije &rarr;
+          </button>
+        </article>
+
+        <article class="gallery-card" data-category="ceramic exterior">
+          <img
+            src="../assets/images/placeholder.png"
+            alt="Završna zaštita laka Mercedesa-Benz C-klase"
+            width="500"
+            height="300"
+          />
+          <h2>Mercedes-Benz C-klasa</h2>
+          <p>Keramička zaštita · kolovoz 2026.</p>
+          <button type="button" class="gallery-open" data-gallery-id="mercedes">
+            Pogledaj fotografije &rarr;
+          </button>
+        </article>
+      </div>
+
+      <nav class="gallery-pagination" aria-label="Stranice galerije">
+        <button type="button" disabled>&larr; Prethodna</button>
+        <button type="button" aria-current="page">1</button>
+        <button type="button">2</button>
+        <button type="button">Sljedeća &rarr;</button>
+      </nav>
+
+      <p class="gallery-count" aria-live="polite">Prikazano 6 radova.</p>
+      <p>Fotografije objavljujemo uz suglasnost vlasnika vozila.</p>
+
+      <section>
+        <h2>Spremni za novi sjaj?</h2>
+        <p>Odaberite uslugu i pronađite termin koji vam odgovara.</p>
+        <a href="booking.html" class="button">Rezerviraj termin &rarr;</a>
+      </section>
+    </main>
     <footer>
       <div class="footer-columns">
         <div>
